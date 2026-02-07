@@ -1,4 +1,4 @@
-import type { PokemonListItem } from "@/hooks/usePokemon";
+import type { PokemonListItem } from "@/context/pokemonContext/PokemonProvider";
 import { getPokemonImage } from "@/utils/getPokemonImage";
 
 type PokemonCardItemProps = {
